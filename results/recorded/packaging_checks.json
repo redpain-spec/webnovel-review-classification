@@ -1,0 +1,23 @@
+{
+  "packaged_code_smoke_trials": 50,
+  "packaged_code_completed_trials": 50,
+  "encoder_in_smoke_test": false,
+  "full_1840_run_rerun_for_packaging": false,
+  "full_report_basis": "보존한 완료 실험 결과; 저장된 test 정답·예측에서 지표 재계산",
+  "controlled_abc_match": "공개 코드의 고정 A·B·C 결과와 보완 실행 결과 일치",
+  "save_load_prediction": "smoke 모델 저장·불러오기·새 입력 예측 확인",
+  "report_pages": 6,
+  "raw_data_in_public_package": false,
+  "large_models_in_public_package": false,
+  "pending": [
+    "공개 데이터 다운로드 URL 등록"
+  ],
+  "automatic_report_code": false,
+  "last_notebook_section": "8.1 새 리뷰 입력",
+  "evaluation_summary_in_section_8": true,
+  "current_code_smoke_trials": 50,
+  "current_code_smoke_same_test_metrics": true,
+  "completed_trial_log_rows": 1840,
+  "checkpoint_rows": 184,
+  "repository_url": "https://github.com/redpain-spec/webnovel-review-classification"
+}

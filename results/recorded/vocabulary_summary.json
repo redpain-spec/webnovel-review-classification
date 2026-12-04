@@ -1,0 +1,10 @@
+{
+  "size_including_UNK": 852,
+  "min_frequency": 2,
+  "fit_rows": 1200,
+  "tokenizer": "[가-힣A-Za-z0-9]+; NFKC; lowercase",
+  "UNK_ID": 0,
+  "validation_tokens": 8005,
+  "validation_unknown_tokens": 4439,
+  "validation_unknown_rate": 0.554528419737664
+}

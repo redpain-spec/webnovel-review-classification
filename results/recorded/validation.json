@@ -1,0 +1,18 @@
+{
+  "source_matches_attachment": true,
+  "source_sha256": "8bb92b6794d70761c3ecfb056b01c0d115b2ccbda57c494b1aff97d7586a18ee",
+  "rows": 5000,
+  "saved_test_metrics_recomputed": {
+    "acc": 0.82,
+    "macro_precision": 0.9467708140380516,
+    "macro_recall": 0.9549953749750911,
+    "macro_f1": 0.9497323335677531,
+    "micro_f1": 0.945664739884393,
+    "samples_f1": 0.9462,
+    "hamming_loss": 0.03133333333333333,
+    "sample_jaccard": 0.918,
+    "mean_score": 0.9153992683630365
+  },
+  "completed_run_attempts": 1840,
+  "controlled_comparison": "Fixed alpha=1, min_frequency=2; only unigram vs bigram changes between B and C. Supplemental evaluation, not selection."
+}

@@ -1,0 +1,13 @@
+{
+  "source": "webnovel_reviews_5000.csv",
+  "sha256": "8bb92b6794d70761c3ecfb056b01c0d115b2ccbda57c494b1aff97d7586a18ee",
+  "rows": 5000,
+  "empty_removed": 0,
+  "duplicates_removed": 0,
+  "augmentation": "학습 전용 신규 문구 조합, 독립 사람 검토 없음",
+  "generation_methods": {
+    "AI신규문구조합_학습전용_2표현": 2500,
+    "AI문구조합_분할별문구풀_5표현": 2000,
+    "AI작성_100개기본사례_각5개표현변형": 500
+  }
+}

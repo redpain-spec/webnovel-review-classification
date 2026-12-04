@@ -1,0 +1,145 @@
+{
+  "basis": "첨부한 종합개선 Optuna 노트북 및 로컬에 저장된 완료 실험 산출물",
+  "source_notebook": "자연어처리_최종_코드정리본.ipynb (2026-12-04 갱신본)",
+  "completed_run": "summary.json 기준 1840회 시도 및 성공",
+  "test_validation": "저장된 500행 정답·예측으로 모든 최종 지표를 다시 계산하여 일치 확인",
+  "supplement": "기본 어휘 통계 및 사전 고정 NB unigram/bigram 비교를 추가 실행. 최종 모델 재선정 없음.",
+  "snapshots": [
+    {
+      "name": "summary.json",
+      "bytes": 11207,
+      "sha256": "979ad78f3861e2ce482198357a27f46de652890dfc470337faa9ec93e1fa7401",
+      "modified": "2026-12-04T16:25:51.548461"
+    },
+    {
+      "name": "test_metrics.csv",
+      "bytes": 436,
+      "sha256": "402c6bdf6c90b9d715a83b40ef21ea2931a2444bea5fb6071a65916a476c9c9d",
+      "modified": "2026-12-04T16:25:51.407435"
+    },
+    {
+      "name": "class_metrics.csv",
+      "bytes": 514,
+      "sha256": "8535e2ee5de4b538779b8db7ac1ea9831dac12f3eb20c37ef61a28912fe68e93",
+      "modified": "2026-12-04T16:25:51.414430"
+    },
+    {
+      "name": "test_predictions.csv",
+      "bytes": 121967,
+      "sha256": "bf84a163db2cb3ad97efbaacdb97ddcdf80f4a9ef0df30dd8918cb5e8dc90071",
+      "modified": "2026-12-04T16:25:51.422443"
+    },
+    {
+      "name": "error_analysis.csv",
+      "bytes": 23118,
+      "sha256": "fd7b7865de7a8f7d3bdfd5a6678ccd4bff5fbbe5dc94d8a37321382950812c35",
+      "modified": "2026-12-04T16:25:51.425437"
+    },
+    {
+      "name": "new_inputs.csv",
+      "bytes": 419,
+      "sha256": "563add039b7ee9b2d12b518709f90422a69e91bcda106ce10e84196befdf01d8",
+      "modified": "2026-12-04T16:25:51.528335"
+    },
+    {
+      "name": "model_scores.csv",
+      "bytes": 1994,
+      "sha256": "2009f16df061be0576098134f0435df28b36fe1597368f1e52f9ed40b0e1c920",
+      "modified": "2026-12-04T16:25:29.845983"
+    },
+    {
+      "name": "stage_comparison.csv",
+      "bytes": 1833,
+      "sha256": "9ee5754862f5885858c87b41cf9fddafac443e9cf634fd501e3bc8f4d86334da",
+      "modified": "2026-12-04T16:25:29.833611"
+    },
+    {
+      "name": "stage_final_scores.csv",
+      "bytes": 1882,
+      "sha256": "74083e9352c49926dd84b645d167fafd19906ce11da1410a739b45fc0c24e1ae",
+      "modified": "2026-12-04T16:25:29.842976"
+    },
+    {
+      "name": "budget_comparison.csv",
+      "bytes": 1811,
+      "sha256": "a84a62fa8863493106e6707d29e501ae60fd228b4850de092c7501f0b95a4ea0",
+      "modified": "2026-12-04T16:25:29.892260"
+    },
+    {
+      "name": "selection.json",
+      "bytes": 601,
+      "sha256": "9b3849b33336e6ccc2d9ddbf2f3669df5e735b51cb991ab36f8f5eef9510bd2d",
+      "modified": "2026-12-04T16:25:29.865685"
+    },
+    {
+      "name": "best_model.joblib",
+      "bytes": 34153,
+      "sha256": "58080e0a5ef90a47aee8b0d7d377646f9b9ba7207e6282029f882c8efd421a05",
+      "modified": "2026-12-04T16:25:29.864676"
+    },
+    {
+      "name": "best_F_pretrained.joblib",
+      "bytes": 34140,
+      "sha256": "17e1789002e78775b006a042286666084025ca60a28a43477da98aae98b4bbd5",
+      "modified": "2026-12-04T16:25:28.872168"
+    },
+    {
+      "name": "report.md",
+      "bytes": 3649,
+      "sha256": "c3f4bdcda98cf8f8067a765e47a77986d0c98db1fdeb752177449ca06111b86b",
+      "modified": "2026-12-04T16:25:51.552457"
+    },
+    {
+      "name": "optimization_progress.png",
+      "bytes": 53972,
+      "sha256": "81ec8ea59dead5452d07fe732282ce2296ad2efd4da28a9f0ebc82f821a05e9b",
+      "modified": "2026-12-04T16:25:30.218123"
+    },
+    {
+      "name": "stage_comparison.png",
+      "bytes": 38510,
+      "sha256": "442e1b8acacea28ff13ea4b89a01514782830316a802f4637c3969dbba53d5c2",
+      "modified": "2026-12-04T16:25:30.027914"
+    },
+    {
+      "name": "config.json",
+      "bytes": 1274,
+      "sha256": "b1384393b43b1585a3f633cae71cb0657a5fed47e665425982c4e1b624b5b816",
+      "modified": "2026-12-04T16:25:57.008739"
+    },
+    {
+      "name": "vocab.json",
+      "bytes": 18378,
+      "sha256": "cb3cdb73170b30c7b473ee9a79dd610bf486938c4f85357900b78a6682145f67",
+      "modified": "2026-12-04T16:25:57.184681"
+    },
+    {
+      "name": "token_counts.json",
+      "bytes": 17238,
+      "sha256": "f69c3c9e6bd56ec3fad4a5bb5561b2456cb91098bf18ac83b3335f0ed4373fa5",
+      "modified": "2026-12-04T16:25:57.187693"
+    },
+    {
+      "name": "token_examples.json",
+      "bytes": 4194,
+      "sha256": "f17efcd308cc07364f9c0d2bb9bfebab8c5782a1a88b832b8a895e71bd7f58d8",
+      "modified": "2026-12-04T16:25:57.189817"
+    },
+    {
+      "name": "split_summary.csv",
+      "bytes": 282,
+      "sha256": "4a637444f282900b0bdef6a6c7c904b167cb0896246b5e31c44887aab9db4d1e",
+      "modified": "2026-12-04T16:25:57.122662"
+    },
+    {
+      "name": "data_manifest.json",
+      "bytes": 485,
+      "sha256": "099357d3b1e9f7e0cfadd5b153cf69b2d6a6dde55f7668ce50b3543b8bb0bc60",
+      "modified": "2026-12-04T16:25:57.125702"
+    }
+  ],
+  "complete_history_validation": "재실험 종료 후 확보한 1840개 완료 로그 및 184개 체크포인트가 기존 요약·최고 단계 점수와 일치함을 확인했습니다.",
+  "report_generation_removed": "자동 PDF/Markdown 보고서 작성 코드와 9번 단계는 삭제했습니다. 최신 코드처럼 summary.json 평가 기록 저장은 8번에 유지합니다.",
+  "report_source": "웹소설_리뷰_분류_보고서_제출본(1).pdf (제출자 최종 지정 파일)",
+  "report_sha256": "ccb91063e899b2900c92f2c0295307cbc813b6d900cb7d138eb44ed930edfd23"
+}

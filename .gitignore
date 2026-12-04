@@ -1,0 +1,24 @@
+# Raw data and all runtime outputs stay local.
+data/raw/
+runs/
+*.joblib
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.bin
+*.db
+*.sqlite*
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.cache/
+.pytest_cache/
+.env
+.env.*
+.DS_Store

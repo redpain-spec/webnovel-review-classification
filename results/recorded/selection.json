@@ -1,0 +1,21 @@
+{
+  "stage": "F_pretrained",
+  "run": 37,
+  "model": "KoSRoBERTa+LR",
+  "parameter_name": "C",
+  "parameter": 24.789161876868487,
+  "class_weight": "balanced",
+  "use_threshold": true,
+  "feature": "pretrained",
+  "status": "complete",
+  "acc": 0.822,
+  "macro_precision": 0.9456171159059847,
+  "macro_recall": 0.9514574314574316,
+  "macro_f1": 0.9457125141127228,
+  "micro_f1": 0.9447640966628308,
+  "samples_f1": 0.9461333333333333,
+  "hamming_loss": 0.032,
+  "sample_jaccard": 0.9213333333333332,
+  "mean_score": 0.9146524860272216,
+  "thresholds": "[0.4, 0.6, 0.5, 0.5, 0.6]"
+}

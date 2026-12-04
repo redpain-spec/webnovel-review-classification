@@ -1,0 +1,6 @@
+﻿split,rows,families,plot,character,worldbuilding,writing,emotion,unspecified
+base,1200,240,385,375,375,415,350,115
+full,3700,1490,1157,1183,1099,1195,1188,351
+calibration,300,60,110,85,110,110,115,35
+valid,500,100,150,140,165,155,200,50
+test,500,100,135,185,145,170,175,50

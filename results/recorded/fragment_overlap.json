@@ -1,0 +1,8 @@
+{
+  "method": "Split on .!? or spaced / or spaced —, normalize spaces, retain fragments >=15 characters. Exact fragment matches only.",
+  "fit_unique_fragments": 338,
+  "test_unique_fragments": 93,
+  "shared_unique_fragments": 2,
+  "test_fragment_overlap_rate": 0.021505376344086023,
+  "note": "Common review wording can also match; this is not a proof of whole-review label leakage."
+}
