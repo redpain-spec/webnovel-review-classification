@@ -2,11 +2,11 @@
 
 [GitHub 저장소](https://github.com/redpain-spec/webnovel-review-classification) · [제출 보고서 PDF](reports/webnovel_report.pdf) · [실험 노트북](notebooks/webnovel_experiment.ipynb)
 
-과제 주제
+## 과제 주제
 
 자연어처리 및 머신러닝을 활용한 웹소설 리뷰의 가치 요소 다중 라벨 분류
 
-프로젝트 개요
+## 프로젝트 개요
 
 웹소설 리뷰를 분석하여 서사·전개, 캐릭터, 세계관·설정, 문체·표현, 감정·여운의 다섯 가지 가치 요소를 분류합니다. 하나의 리뷰에 여러 라벨을 부여하며, 해당 요소가 없는 경우 구체적 요소 없음으로 분류합니다.
 
